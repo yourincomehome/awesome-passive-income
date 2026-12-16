@@ -297,6 +297,7 @@ Awesome-Passive-Income is an amazing list for people who plan to launch an onlin
 - [Swagbucks](https://swagbucks.com) - Swagbucks gives you the most opportunities to earn money
 - [Toluna](https://toluna.com) - Toluna is a service to ask and answer questions and get rewarded for sharing your opinions.
 - [InboxDollars](https://www.inboxdollars.com) - InboxDollars is a convenient way to make some extra money online quickly by browsing and searching
+- [CinchDollars](https://www.cinchdollars.com) - A global paid survey rewards platform with PayPal, gift card, and regional payouts plus free zero-login side-hustle ROI and payout fee calculators.
 - [SurveyPlanet](https://surveyplanet.com/) - SurveyPlanet is on-demand software for creating surveys and collecting survey results in the cloud.
 - [Typeform](https://www.typeform.com/) - Typeform makes collecting and sharing information comfortable and conversational. It's a web based platform you can use to create anything from surveys to apps, without needing to write a single line of code
 - [SurveyMonkey](https://www.surveymonkey.com/) - SVMK Inc., doing business as SurveyMonkey, is an online survey development cloud-based software as a service company. 
