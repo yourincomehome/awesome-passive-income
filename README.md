@@ -65,6 +65,7 @@ Awesome-Passive-Income is an amazing list for people who plan to launch an onlin
 - [Peerfly](https://peerfly.com) - Peerfly is a rapidly growing affiliate network that gets you access to 3,300+ merchants.
 ### Affiliation Program
 - [Amazon Affiliates](https://affiliate-program.amazon.com) - Amazon Affiliate is an affiliate marketing program for website owners and bloggers to become Amazon Associates. 
+- [Bitpont](https://www.bitpont.com/referrals/) - Referrers earn 20% of the fees Bitpont receives on qualifying trades. A Solana wallet is required to create an invitation link. Payouts are reviewed manually.
 - [eBay Partner Network](https://partnernetwork.ebay.com) - eBay Partner Network is an eBay
 - [ClickBank](https://clickbank.com) - ClickBank is an affiliate network that has a lot of digital products, though it also offers physical products as well.
 - [CJ Affiliate](https://www.cj.com) - CJ Affiliate is another affiliate network that brings together thousands of different merchants under one roof (a lot like ShareASale).
